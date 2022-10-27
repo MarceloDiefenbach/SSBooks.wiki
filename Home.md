@@ -1,4 +1,4 @@
-this project was made for the technical test of a vacancy for iOs Junior developer using swift with UIKit and Storyboard and consuming data from an api in GraphQL
+This project was made for a technical test of a vacancy for iOs Junior Developer using Swift with UIKit and Storyboard and consuming data from an API in GraphQL
 
 iPhone 12
 
