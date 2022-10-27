@@ -3,6 +3,7 @@ This project was made for a technical test of a vacancy for iOs Junior Developer
 iPhone 12
 
 ![](https://i.postimg.cc/HnsrwZgG/Simulator-Screen-Shot-i-Phone-12-2022-10-26-at-20-56-27.png)
+![](https://i.postimg.cc/htHQk19x/Simulator-Screen-Shot-i-Phone-12-2022-10-26-at-20-56-34.png)
 
 iPhone 8
 
